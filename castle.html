@@ -1,0 +1,113 @@
+<head>
+    <meta charset="UTF-8">
+    <title>You Have Entered Papa's Lair</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap" rel="stylesheet">
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: "MedievalSharp", cursive;
+            text-align: center;
+            color: white;
+
+            background-image: url("shame.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: auto;
+            height: auto;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: -1;
+        }
+
+        .box {
+            background-color: rgba(0, 0, 0, 0.2);
+            border: 4px solid gray;
+            padding: 35px;
+            margin: 45px auto;
+            width: 85%;
+            border-radius: 12px;
+        }
+
+        h1 {
+            font-size: 44px;
+            color: black;
+            text-shadow:
+                -2px -2px 0 white,
+                2px -2px 0 white,
+                -2px 2px 0 white,
+                2px 2px 0 white;
+        }
+
+        a {
+            color: rgb(249, 204, 227);
+            display: block;
+            margin: 20px;
+            text-decoration: none;
+        }
+
+        .imageRow {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+        }
+
+        img {
+           max-width: 100%;
+           height: auto
+            border: 3px solid white;
+            border-radius: 10px;
+        }
+
+        .button {
+            background-color: black;
+            color: white;
+            padding: 15px 20px;
+            border: 2px solid gold;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .button:hover {
+            background-color: darkred;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+
+        <h1>You Have Entered Papa's Lair</h1>
+
+        <p>The dungeon walls drip with secrets...somewhere in the darkness...Zaac lurks and yearns</p>
+
+        <a href="https://www.chilis.com" target="_blank">Welcome to Chili's</a>
+        <a href="https://www.screamintothevoid.com" target="_blank">Mystery Time
+            <a href="https://www.veed.io/view/9d179eed-c0be-4815-aea2-b62d5f3673f7?panel=share" target="_blank">Please Enjoy a Little Video from the Birthday Boy</a>
+        </a>
+
+        <div class="imageRow">
+            <img src="tmp.gif">
+            <img src="wolf.png">
+        </div>
+
+        <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" class="button">
+            Leave the Dungeon
+        </a>
+
+    </div>
+
+</body>
+
+</html>
